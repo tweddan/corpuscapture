@@ -1,0 +1,16 @@
+[
+  {
+       "origin": [
+         "http://localhost:5173",
+         "https://mrpl2-2c11f.firebaseapp.com",
+         "https://mrpl2-2c11f.web.app"
+       ],
+       "method": ["GET","PUT","POST","DELETE","HEAD"],
+       "maxAgeSeconds": 3600
+     }
+
+
+
+
+
+   ]
